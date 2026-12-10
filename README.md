@@ -132,7 +132,7 @@ Host: https://www.empirasign.com/api/v1
 | GET           |  /deal-classes/  | None                           |  `get_deal`
 | GET           |  /all-bonds/     | None                           |  `get_active_bonds`
 | GET           |  /all-matchers/  | None                           |  `get_all_matchers`
-| GET           |  /new-issue/     | None                           |  `get_new_issues`
+| GET           |  /new-issue/     | **1 per event record**         |  `get_new_issues`
 | POST          |  /collab/        | None                           |  `get_suggested`
 | GET           |  /mbsfeed/       | None                           |  `get_events`
 | GET           |  /query-log/     | None                           |  `get_query_log`
