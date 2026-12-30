@@ -88,9 +88,19 @@ Follow these steps to install the Empirasign python SDK and set up your project 
 
 1. Obtain API credentials by signing up at our [Free Trial Registration Page](https://www.empirasign.com/register) or reaching out to info@empirasign.com
 2. Install package through the github repository
+
    ```sh
    pip install git+https://github.com/empirasign/python-sdk.git
    ```
+
+   To install a specific version:
+
+   ```sh
+   pip install git+https://github.com/empirasign/python-sdk.git@v1.4.0
+   ```
+
+   See [available versions](https://github.com/empirasign/python-sdk/releases).
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- USAGE EXAMPLES -->
